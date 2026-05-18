@@ -1,0 +1,28 @@
+# Core scientific stack
+numpy>=1.26,<2.2
+pandas>=2.2,<2.3
+pyarrow>=16
+scipy>=1.13
+scikit-learn>=1.5,<1.7
+statsmodels>=0.14
+tqdm>=4.66
+pyyaml>=6.0
+joblib>=1.4
+
+# Plotting
+matplotlib>=3.9
+seaborn>=0.13
+
+# Survival analysis
+lifelines>=0.28
+scikit-survival>=0.23
+
+# Interpretability
+shap>=0.46
+
+# Notebooks
+ipykernel>=6.29
+jupyterlab>=4.2
+
+# Utilities
+rich>=13.7
