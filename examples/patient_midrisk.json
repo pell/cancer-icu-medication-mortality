@@ -1,0 +1,1492 @@
+{
+  "name": "Mid-risk: 68yo F, metastatic solid tumour, sepsis with low-dose pressors",
+  "static": {
+    "age": 68,
+    "gender": "F",
+    "cancer_stratum": "malignant_solid",
+    "metastatic": true,
+    "charlson": 3,
+    "sofa": 7,
+    "apache_ii": 19,
+    "nee_max": 0.12,
+    "vasopressor_minutes": 420,
+    "on_vent": false,
+    "vasopressors": [
+      "norepinephrine"
+    ]
+  },
+  "events": [
+    {
+      "hours": 0.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 0.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 0.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 1.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 1.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 2.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 2.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 2.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 3.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 3.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 4.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 4.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 4.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 5.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 5.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 5.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 6.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 6.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 6.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 6.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 7.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 7.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 8.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 8.0,
+      "drug_class": "antifungal"
+    },
+    {
+      "hours": 8.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 9.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 9.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 10.0,
+      "drug_class": "steroid"
+    },
+    {
+      "hours": 10.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 11.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 12.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 12.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 12.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 12.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 13.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 13.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 13.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 14.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 14.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 14.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 15.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 15.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 16.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 16.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 17.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 17.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 18.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 18.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 18.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 19.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 19.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 20.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 20.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 20.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 21.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 21.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 21.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 22.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 23.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 24.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 24.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 24.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 25.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 25.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 26.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 26.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 26.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 27.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 27.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 28.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 28.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 28.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 29.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 29.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 29.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 30.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 30.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 30.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 30.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 31.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 31.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 32.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 32.0,
+      "drug_class": "antifungal"
+    },
+    {
+      "hours": 32.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 33.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 33.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 34.0,
+      "drug_class": "steroid"
+    },
+    {
+      "hours": 34.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 35.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 36.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 36.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 36.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 36.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 37.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 37.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 37.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 38.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 38.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 38.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 39.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 39.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 40.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 40.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 41.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 41.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 42.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 42.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 42.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 43.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 43.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 44.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 44.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 44.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 45.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 45.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 45.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 46.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 47.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 48.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 48.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 48.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 49.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 49.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 50.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 50.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 50.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 51.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 51.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 52.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 52.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 52.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 53.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 53.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 53.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 54.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 54.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 54.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 54.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 55.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 55.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 56.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 56.0,
+      "drug_class": "antifungal"
+    },
+    {
+      "hours": 56.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 57.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 57.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 58.0,
+      "drug_class": "steroid"
+    },
+    {
+      "hours": 58.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 59.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 60.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 60.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 60.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 60.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 61.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 61.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 61.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 62.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 62.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 62.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 63.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 63.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 64.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 64.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 65.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 65.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 66.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 66.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 66.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 67.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 67.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 68.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 68.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 68.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 69.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 69.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 69.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 70.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 71.8,
+      "drug_class": "vasopressor"
+    },
+    {
+      "hours": 72.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 72.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 73.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 74.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 74.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 75.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 76.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 76.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 77.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 77.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 78.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 78.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 78.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 79.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 80.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 80.0,
+      "drug_class": "antifungal"
+    },
+    {
+      "hours": 81.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 82.0,
+      "drug_class": "steroid"
+    },
+    {
+      "hours": 84.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 84.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 84.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 85.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 85.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 86.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 86.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 87.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 88.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 89.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 90.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 90.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 91.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 92.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 92.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 93.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 93.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 96.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 96.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 97.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 98.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 98.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 99.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 100.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 100.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 101.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 101.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 102.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 102.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 102.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 103.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 104.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 104.0,
+      "drug_class": "antifungal"
+    },
+    {
+      "hours": 105.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 106.0,
+      "drug_class": "steroid"
+    },
+    {
+      "hours": 108.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 108.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 108.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 109.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 109.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 110.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 110.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 111.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 112.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 113.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 114.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 114.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 115.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 116.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 116.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 117.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 117.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 120.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 120.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 121.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 122.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 122.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 123.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 124.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 124.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 125.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 125.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 126.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 126.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 126.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 127.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 128.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 128.0,
+      "drug_class": "antifungal"
+    },
+    {
+      "hours": 129.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 130.0,
+      "drug_class": "steroid"
+    },
+    {
+      "hours": 132.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 132.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 132.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 133.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 133.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 134.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 134.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 135.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 136.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 137.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 138.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 138.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 139.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 140.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 140.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 141.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 141.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 144.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 144.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 145.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 146.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 146.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 147.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 148.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 148.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 149.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 149.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 150.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 150.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 150.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 151.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 152.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 152.0,
+      "drug_class": "antifungal"
+    },
+    {
+      "hours": 153.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 154.0,
+      "drug_class": "steroid"
+    },
+    {
+      "hours": 156.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 156.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 156.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 157.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 157.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 158.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 158.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 159.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 160.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 161.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 162.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 162.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 163.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 164.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 164.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 165.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 165.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 168.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 168.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 169.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 170.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 170.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 171.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 172.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 172.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 173.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 173.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 174.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 174.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 174.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 175.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 176.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 176.0,
+      "drug_class": "antifungal"
+    },
+    {
+      "hours": 177.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 178.0,
+      "drug_class": "steroid"
+    },
+    {
+      "hours": 180.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 180.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 180.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 181.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 181.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 182.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 182.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 183.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 184.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 185.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 186.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 186.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 187.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 188.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 188.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 189.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 189.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 192.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 192.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 193.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 194.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 194.5,
+      "drug_class": "antiemetic"
+    },
+    {
+      "hours": 195.0,
+      "drug_class": "acid_suppression"
+    },
+    {
+      "hours": 196.0,
+      "drug_class": "anticoagulant"
+    },
+    {
+      "hours": 196.5,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 197.0,
+      "drug_class": "opioid"
+    },
+    {
+      "hours": 197.0,
+      "drug_class": "electrolyte"
+    },
+    {
+      "hours": 198.0,
+      "drug_class": "diuretic"
+    },
+    {
+      "hours": 198.3,
+      "drug_class": "antibiotic"
+    },
+    {
+      "hours": 198.7,
+      "drug_class": "iv_fluid"
+    },
+    {
+      "hours": 199.0,
+      "drug_class": "cardiovascular"
+    },
+    {
+      "hours": 200.0,
+      "drug_class": "sedative"
+    },
+    {
+      "hours": 200.0,
+      "drug_class": "antifungal"
+    }
+  ]
+}
